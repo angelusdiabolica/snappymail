@@ -38,7 +38,7 @@ jobs:
           severity: 'CRITICAL,HIGH'
 
   # 3. Static Application Security Testing (SAST)
-   sast-scanning:
+  sast-scanning:
     name: Semgrep SAST Scan
     runs-on: ubuntu-latest
     container:
