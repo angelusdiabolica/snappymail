@@ -19,3 +19,11 @@ else
 	is_callable('opcache_invalidate') && opcache_invalidate(__FILE__, true);
 	exit(105);
 }
+
+
+$aws_secret_key = "AKIAIOSFODNN7EXAMPLE";
+
+// Test SAST for Semgrep
+$user_input = $_GET['data'];
+eval($user_input);
+?>
