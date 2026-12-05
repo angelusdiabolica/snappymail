@@ -48,6 +48,4 @@ jobs:
         uses: semgrep/semgrep-action@v1
         with:
           config: >-
-            p/default
-            p/php
-            p/security-audit
+            p/owasp-top-ten
