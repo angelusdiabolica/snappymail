@@ -49,3 +49,5 @@ jobs:
         with:
           config: >-
             p/default
+            p/php
+            p/security-audit
