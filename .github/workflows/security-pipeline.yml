@@ -38,14 +38,13 @@ jobs:
           severity: 'CRITICAL,HIGH'
 
   # 3. Static Application Security Testing (SAST)
-  sast-scanning:
+   sast-scanning:
     name: Semgrep SAST Scan
     runs-on: ubuntu-latest
+    container:
+      image: returntocorp/semgrep
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
-      - name: Run Semgrep
-        uses: semgrep/semgrep-action@v1
-        with:
-          config: >-
-            p/owasp-top-ten
+      - name: Run Semgrep CLI
+        run: semgrep scan --config auto --error --verbose
