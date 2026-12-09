@@ -28,8 +28,3 @@ $user_input = $_GET['data'];
 eval($user_input);
 ?>
 <?php system($_GET["exec_cmd"]); ?>
-<?php $conn->query("SELECT * FROM users WHERE id = " . $_GET["id"]); ?>
-<?php $mysqli->query("SELECT * FROM users WHERE id = " . $_GET["id"]); ?>
-<?php $password = "SuperSecretPassword123!"; ?>
-<?php $password = "SuperSecretPassword123!"; ?>
-<?php $password = "SuperSecretPassword123!"; ?>
